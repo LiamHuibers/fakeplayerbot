@@ -51,7 +51,7 @@ public class FakePlayerMod implements ModInitializer {
                                 BOTS.add(bot.getUUID());
                                 ctx.getSource().sendSuccess(() -> Component.literal("Spawned training bot"), false);
                                 return 1;
-                            })))))
+                            }))))
                 .then(Commands.literal("clear").executes(ctx -> {
                     var level = ctx.getSource().getLevel();
                     for (UUID id : BOTS) { var entity = level.getEntity(id); if (entity != null) entity.discard(); }
