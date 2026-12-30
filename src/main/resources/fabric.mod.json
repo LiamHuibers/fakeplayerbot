@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"fakeplayer","version":"0.1.0","name":"Fake Player Training","description":"Practice against configurable training opponents.","environment":"*","entrypoints":{"main":["com.example.fakeplayer.FakePlayerMod"]},"depends":{"fabricloader":">=0.20.1","minecraft":"26.3","java":">=25","fabric-api":"*"}}
